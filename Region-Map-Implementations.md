@@ -1,5 +1,5 @@
-The menu item **Findings by Region** has mini-maps on the webpages. 
-This documentation describes who they are implemented. 
+The menu item **_Findings by Region_** has mini-maps on the webpages. 
+This documentation describes how they are implemented. 
 
 # Overview
 * For every individual region map, we have a separate **PHP** file (the code for each map) and **.js** files (GeoJSON data) stored in the `/js-custom` folder. 
