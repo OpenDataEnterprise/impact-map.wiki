@@ -22,7 +22,7 @@ The login functionality is built using the [PHP Secure, Advanced Login System](h
 - The rest of the file contains the HTML code to build the page.
 
 
-# Visualization Page in the Admin Interface
+# Visualization Page in the Admin Interface (Menu Item)
 
 The visualizations are built using _D3Plus_.
 
@@ -52,7 +52,7 @@ The visualizations are built using _D3Plus_.
 - The file contains SQL queries to get the data from the MySQL database and convert it into JSON format.
 
 
-# Management Page    
+# Management Page in the Admin Interface (Menu Item)    
 
 This page is built using [DataTables_ Editor](https://editor.datatables.net/).
 
