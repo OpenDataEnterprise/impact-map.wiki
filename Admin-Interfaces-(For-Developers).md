@@ -101,3 +101,15 @@ $('#example').on( 'click', 'tbody td:not(:first-child, :nth-child(2))', function
 - Clicking the "Edit Data Use' button generates a page with multiple data-use for a particular organization.
 - This file is used to get the multiple data-uses for a particular organization and to build the front end and to provide the editing capability.
 - The file is created in PHP and has HTML elements echoed in the 'echo' keyword.
+
+### Data Migration to the ArcGIS
+On the Management page, if you click the "Migrate to Dev" button, it migrates the data in the MySQL DB (production) to the ArcGIS' development database. If you click the "Migrate to Prod" button, it migrates the data from MySQL production to the ArcGIS' production database. Used files are as follows:
+
+`html/admin/Datatables-editor/examples/inline-editing/simple.html`
+As mentioned above, this file defines all the menu items. "Migrate to Dev" and "Migrate to Prod" buttons are linked to `migrate_trigger.php` and `migrate_trigger_prod.php`, respectively. 
+
+`html/admin/Datatables-editor/examples/inline-editing/migrate_trigger.php`
+- This is a very basic, un-styled interface that shows the progress of data migration. 
+- This PHP file triggers `html/admin/Datatables-editor/examples/inline-editing/agol-integration/agol_integration.py` and outputs the results on the webpage. 
+- `migrate_trigger_prod.php` works in the same way, but it puts a different environment variable to target production database on ArcGIS. 
+- In order to show the output of the Python scripts, it sets "output_buffering" to "off" so the browser shows whatever that receives from the scripts.
