@@ -17,3 +17,6 @@ Here, the function is following the SLIM framework's convention, and the query i
 - The entire DB schema is as follows:
 
 ![Image of DB Schema](http://myeong.github.io/impactmap_db.png)
+
+# PHPMYADMIN
+In addition to the admin interface, there is PHPMyAdmin is installed for back-end management, which is available at `http://opendataimpactmap.org/phpmyadmin`
